@@ -1,0 +1,246 @@
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 1
+Enter Name: Ram
+Enter Initial Balance: 1000
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 2
+Enter Name: sham
+Enter Initial Balance: 3000
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 3
+Enter Name: harsh
+Enter Initial Balance: 8000
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 4
+Enter Name: Rutuja
+Enter Initial Balance: 600
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 5
+Enter Name: parth
+Enter Initial Balance: 5000
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 6
+Enter Name: yogita
+Enter Initial Balance: 30
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 7
+Enter Name: gayatri
+Enter Initial Balance: 1000
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 8
+Enter Name: tilk
+Enter Initial Balance: 50
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 9
+Enter Name: sneha
+Enter Initial Balance: 39000
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 1
+Enter Account Number: 10
+Enter Name: riya
+Enter Initial Balance: 89
+Account Created Successfully!
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 7
+
+ACCOUNT DETAILS
+
+Account Number: 111
+Name: Ganesh Jadhav
+Balance: 5000.00
+
+Account Number: 100
+Name: Geeta jadhav
+Balance: 7600.00
+
+Account Number: 1
+Name: Ram
+Balance: 1000.00
+
+Account Number: 2
+Name: sham
+Balance: 3000.00
+
+Account Number: 3
+Name: harsh
+Balance: 8000.00
+
+Account Number: 4
+Name: Rutuja
+Balance: 600.00
+
+Account Number: 5
+Name: parth
+Balance: 5000.00
+
+Account Number: 6
+Name: yogita
+Balance: 30.00
+
+Account Number: 7
+Name: gayatri
+Balance: 1000.00
+
+Account Number: 8
+Name: tilk
+Balance: 50.00
+
+Account Number: 9
+Name: sneha
+Balance: 39000.00
+
+Account Number: 10
+Name: riya
+Balance: 89.00
+
+===== BANKING MANAGEMENT SYSTEM =====
+1. Create Account
+2. Update Account
+3. Delete Account
+4. View Account
+5. Deposit Money
+6. Withdraw Money
+7. View All Accounts
+8. Transaction History
+9. Exit
+
+Enter Your Choice: 9
+Thank You!
